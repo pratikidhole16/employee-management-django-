@@ -1,0 +1,23 @@
+Employee Management System (Django)
+This is a Django-based Employee Management System developed to understand real-world Django project structure and CRUD operations.
+
+Features
+Add, update, delete employee records
+Admin panel for managing employees
+Django ORM based database handling
+User-friendly interface
+Tech Stack
+Python
+Django
+SQLite
+HTML, CSS
+How to Run the Project
+Create and activate virtual environment
+Install Django
+Run migrations
+Start Django development server
+Learning Outcome
+Django project structure
+Models, Views, URLs flow
+Admin panel usage
+Database migrations
