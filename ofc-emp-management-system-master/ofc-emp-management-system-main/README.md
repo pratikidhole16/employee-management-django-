@@ -1,5 +1,3 @@
-# ofc-emp-management-system
-Python-Django project
 # Employee Management System (Django)
 
 This is a Django-based Employee Management System developed to understand
